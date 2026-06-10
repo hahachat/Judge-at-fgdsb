@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Command School — an Ender's Game–inspired fleet battle</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="overlay" class="visible">
+
+  <section id="menu" class="screen visible">
+    <h1>COMMAND SCHOOL</h1>
+    <p class="subtitle">A fleet-battle simulation inspired by <em>Ender's Game</em></p>
+    <p class="flavor">"It's not a game."</p>
+    <div class="buttons">
+      <button id="menu-start">NEW CAMPAIGN</button>
+      <button id="menu-continue" style="display:none">CONTINUE</button>
+    </div>
+    <p id="menu-best" class="small"></p>
+    <div class="controls-hint">
+      <p>LEFT-CLICK / DRAG — select ships &nbsp;·&nbsp; RIGHT-CLICK — move / attack</p>
+      <p>1–4 — select by class &nbsp;·&nbsp; CTRL+1–5 — assign group &nbsp;·&nbsp; A — select all</p>
+      <p>S — stop &nbsp;·&nbsp; SPACE — pause &nbsp;·&nbsp; D — fire M.D. Device &nbsp;·&nbsp; ESC — deselect</p>
+    </div>
+  </section>
+
+  <section id="briefing" class="screen">
+    <h2 id="briefing-title">SIMULATION 1</h2>
+    <p class="transmission-label">— INCOMING TRANSMISSION —</p>
+    <pre id="briefing-body"></pre>
+    <div class="buttons">
+      <button id="briefing-launch">LAUNCH [ENTER]</button>
+    </div>
+  </section>
+
+  <section id="victory" class="screen">
+    <h2>SIMULATION COMPLETE</h2>
+    <p id="victory-stats" class="small"></p>
+    <p class="flavor">"Adequate. The next one is harder."</p>
+    <div class="buttons">
+      <button id="victory-next">CONTINUE [ENTER]</button>
+    </div>
+  </section>
+
+  <section id="defeat" class="screen">
+    <h2>FLEET LOST</h2>
+    <p class="flavor">"You lose every battle you fight twice. Again."</p>
+    <div class="buttons">
+      <button id="defeat-retry">RETRY [ENTER]</button>
+    </div>
+  </section>
+
+  <section id="ending" class="screen">
+    <h2>THE SIMULATION IS OVER.</h2>
+    <p class="flavor big">It was never a simulation.</p>
+    <p class="small">The fleet was real. The world was real. The war is over.</p>
+    <p id="ending-score" class="small"></p>
+    <div class="buttons">
+      <button id="ending-restart">RETURN [ENTER]</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/entities.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/render.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
