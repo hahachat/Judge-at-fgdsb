@@ -1,0 +1,117 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #04060c;
+  font-family: "Courier New", Courier, monospace;
+  color: #a0dcff;
+}
+
+#game {
+  display: block;
+  position: absolute;
+  inset: 0;
+  cursor: crosshair;
+}
+
+/* Full-screen overlay holding the menu/briefing/etc. screens */
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(4, 6, 12, 0.78);
+  z-index: 10;
+}
+#overlay.visible { display: flex; }
+
+.screen {
+  display: none;
+  max-width: 640px;
+  padding: 40px 48px;
+  border: 1px solid rgba(120, 200, 255, 0.35);
+  background: rgba(8, 14, 26, 0.92);
+  box-shadow: 0 0 40px rgba(60, 140, 200, 0.15), inset 0 0 60px rgba(20, 50, 90, 0.2);
+  text-align: center;
+}
+.screen.visible { display: block; }
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 42px;
+  letter-spacing: 8px;
+  color: #d8f2ff;
+  text-shadow: 0 0 18px rgba(120, 200, 255, 0.6);
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 24px;
+  letter-spacing: 4px;
+  color: #d8f2ff;
+}
+
+.subtitle {
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: #6fa8c8;
+}
+
+.flavor {
+  font-style: italic;
+  color: #ffd98a;
+  margin: 14px 0;
+}
+.flavor.big { font-size: 22px; }
+
+.small { font-size: 13px; color: #7fb6d8; }
+
+.transmission-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #5a8aa8;
+  margin: 0 0 10px;
+}
+
+#briefing-body {
+  text-align: left;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #b8e6a0;
+  min-height: 170px;
+  margin: 0 0 16px;
+  white-space: pre-wrap;
+}
+
+.buttons { margin-top: 18px; }
+
+button {
+  font-family: inherit;
+  font-size: 15px;
+  letter-spacing: 2px;
+  padding: 10px 26px;
+  margin: 0 8px;
+  color: #d8f2ff;
+  background: rgba(30, 70, 110, 0.4);
+  border: 1px solid rgba(120, 200, 255, 0.6);
+  cursor: pointer;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+button:hover {
+  background: rgba(60, 120, 180, 0.55);
+  box-shadow: 0 0 14px rgba(120, 200, 255, 0.45);
+}
+
+.controls-hint {
+  margin-top: 26px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(120, 200, 255, 0.2);
+}
+.controls-hint p {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #5a8aa8;
+}
