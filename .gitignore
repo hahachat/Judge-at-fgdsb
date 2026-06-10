@@ -38,3 +38,6 @@ run.command
 *.class
 *.pyc
 judge/stdout.txt
+# OpenWild
+openwild/build/
+*.owsave

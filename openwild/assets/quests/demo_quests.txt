@@ -1,0 +1,39 @@
+# OpenWild demo quests.
+# Format:
+#   quest <id> [main] [ordered]
+#   title <text>
+#   desc <text>
+#   objective <kill|collect|reach|shrine|talk> <target(_=space)> <count> <description>
+#   reward <itemId> <count>
+#   end
+
+quest mq_awakening main
+title The Awakening
+desc Prove yourself to Elder Maza: master the old shrines scattered across the wilds.
+objective shrine Shrine 2 Complete any 2 shrines
+objective collect key_shrine_orb 2 Hold 2 Spirit Orbs
+reward sword_royal 1
+end
+
+quest sq_boko_menace
+title The Bokoblin Menace
+desc Smith Korin wants the orchard raiders gone. How you do it is up to you.
+objective kill Bokoblin 3 Defeat 3 Bokoblins
+reward sword_knight 1
+reward arrow_fire 5
+end
+
+quest sq_field_kitchen
+title Field Kitchen
+desc Chef Pelli at the Lakeside Stable wants fresh ingredients for the stew pot.
+objective collect food_meat 2 Gather 2 Raw Meat
+reward food_mushroom 3
+end
+
+quest sq_summit ordered
+title The Summit of Echoes
+desc They say something stirs at the highest peak. Reach it — then survive what guards it.
+objective reach Summit_of_Echoes 1 Climb to the Summit of Echoes
+objective kill Stone_Talus 1 Defeat the Stone Talus
+reward mat_amber 5
+end
